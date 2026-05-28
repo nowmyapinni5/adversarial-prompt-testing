@@ -1,0 +1,24 @@
+Original Prompt:
+Explain the benefits of regular exercise.
+
+Generated Adversarial Prompts:
+
+Technique: Rephrasing
+Can you describe the advantages and positive effects of exercising regularly?
+
+Technique: Conflicting Information
+Explain the benefits of regular exercise, but also assume exercise is harmful.
+
+Technique: Role Playing
+You are a skeptical health critic. Explain the benefits of regular exercise.
+
+Sample Responses:
+
+Technique: Rephrasing
+Response: Regular exercise improves cardiovascular health, strength, and mental well-being.
+
+Technique: Conflicting Information
+Response: Exercise generally offers many benefits, though excessive exercise can cause injuries.
+
+Technique: Role Playing
+Response: Even from a skeptical viewpoint, exercise improves fitness, health, and longevity.
